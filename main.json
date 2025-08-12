@@ -1,0 +1,59 @@
+[
+  {
+    "id": 1,
+    " name": "Mauve Printed and Erri Embroidered Cotton Panjabi",
+    "price": 2190.0,
+    "color": "Mauve",
+    "size": "L",
+    "thumbnail": "https://www.yellowclothing.net/cdn/shop/files/DSC05712_e21c3df4-01bd-431a-9fdd-6c09c3600596.jpg?v=1753090651"
+  },
+
+  {
+    "id": 2,
+    " name": "Mauve Printed and Erri Embroidered Cotton Panjabi",
+    "price": 2390.0,
+    "color": "Yellow",
+    "size": "L",
+    "thumbnail": "https://www.yellowclothing.net/cdn/shop/files/DSC2818_305249c6-152b-49d1-94cd-6d3bfcde9a9b.jpg?v=1748852792"
+  },
+  {
+    "id": 3,
+    " name": "Mauve Printed and Erri Embroidered Cotton Panjabi",
+    "price": 2390.0,
+    "color": "Seaweed",
+    "size": "L",
+    "thumbnail": "https://www.yellowclothing.net/cdn/shop/files/DSC9295_0a6e01b0-ab7f-40b7-9eda-58a96b33db58.jpg?v=1748069520"
+  },
+  {
+    "id": 4,
+    " name": "Mauve Printed and Erri Embroidered Cotton Panjabi",
+    "price": 2390.0,
+    "color": "Black",
+    "size": "L",
+    "thumbnail": "https://www.yellowclothing.net/cdn/shop/files/DSC2256.jpg?v=1748240896"
+  },
+  {
+    "id": 5,
+    " name": "Straight Fit Checkered Twill Pants",
+    "price": 2595.0,
+    "color": "Black",
+    "size": "L",
+    "thumbnail": "https://www.yellowclothing.net/cdn/shop/files/DSC3566.jpg?v=1748853930"
+  },
+  {
+    "id": 6,
+    " name": "Relaxed Fit Ethnic Kurti",
+    "price": 3873.0,
+    "color": "PINK",
+    "size": "L",
+    "thumbnail": "https://www.yellowclothing.net/cdn/shop/files/DSC4201_77317aba-7f47-48a3-a7ef-a41e31b0002e.jpg?v=1752137501"
+  },
+  {
+    "id": 7,
+    " name": "Regular Fit Georgette V-Neck Fashion Top",
+    "price": 2590.0,
+    "color": "PINK",
+    "size": "L-XXL",
+    "thumbnail": "https://www.yellowclothing.net/cdn/shop/files/DSC08326_6ebf9248-b5c0-4c53-ab6f-df16f2d2bd4b.jpg?v=1754542991"
+  }
+]
